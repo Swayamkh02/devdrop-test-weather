@@ -1,0 +1,7 @@
+{
+  "name": "devdrop-test-weather",
+  "version": "0.1.0",
+  "description": "Weather in your terminal. Test fixture for DevDrop.",
+  "type": "module",
+  "bin": { "weather": "./cli.js" }
+}
